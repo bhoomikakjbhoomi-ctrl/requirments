@@ -1,6 +1,6 @@
 
 """
-Health Assistant: COVID-19 Help Chatbot
+Health Assistant: movie Help Chatbot
 Powered by Groq + LangChain + Streamlit
 
 Run:
@@ -131,10 +131,7 @@ st.warning(
 # --------------------------------------------------
 
 SYSTEM_PROMPT = """
-You are a kind and calm COVID-19 health assistant.
-
-You are talking to: {audience}.
-Use words they understand.
+you are a kannada moviestory director
 
 Rules:
 
